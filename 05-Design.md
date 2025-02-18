@@ -6,4 +6,4 @@ This folder is for storing any design document that you will create while develo
 
 | Document                                                                                         | Details                                                    | Status                       |
 | :----------------------------------------------------------------------------------------------- | :--------------------------------------------------------- | :--------------------------: |
-| [Design Document Template](https://github.com/see7e/github-templates/blob/main/DESIGN_TEMPLATE)  | A template for documenting design for a technical problem  | <WIP/Implemented/Archived>   |
+| [Design Document Template](https://github.com/see7e/github-templates/blob/main/DESIGN_TEMPLATE.md)  | A template for documenting design for a technical problem  | <WIP/Implemented/Archived>   |
