@@ -7,10 +7,12 @@ We plan to build the application using [Architecture] style.
 > [!TIP]
 > We recommend building architecture using [Draw.io](https://app.diagrams.net/). Draw.io also has a desktop application.
 
-
 > [!TIP]
 > **You can also document your architecture using [C4Model](https://c4model.com/).  We recommend C1(System Context) and C2(Container) diagrams.**  
 > C4 model is a lean graphical notation technique for modelling the architecture of software systems. It is based on a structural decomposition of a system into containers and components and relies on existing modelling techniques such as the Unified Modelling Language (UML) or Entity Relation Diagrams (ERD) for the more detailed decomposition of the architectural building blocks.
+
+> [!TIP]
+> Use [this](https://github.com/adr/adr-log) tool to create ADR logs (*Generate an architectural decision log out of architectural decision records (ADRs)*).
 
 ## Technologies
 
